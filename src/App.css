@@ -1,0 +1,75 @@
+/* App.css */
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  width: 280px;
+}
+
+.calculator input {
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  text-align: right;
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.buttons button {
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.buttons button:hover {
+  background-color: #e0e0e0;
+}
+
+.buttons button:active {
+  background-color: #d0d0d0;
+}
+
+/* Clear button (C) */
+.buttons button:first-child {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.buttons button:first-child:hover {
+  background-color: #ff4757;
+}
+
+/* Equal button (=) */
+.buttons button:nth-child(16) {
+  background-color: #4ecdc4;
+  color: white;
+}
+
+.buttons button:nth-child(16):hover {
+  background-color: #44a08d;
+}
